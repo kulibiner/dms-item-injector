@@ -62,7 +62,7 @@ class IEDViewer:
             return client.get_logical_nodes(LogicalDevice)
 
 
-    def getDataObject(self, LogicalNode:str):
+    def getDataObject(self, LogicalDevice:str, LogicalNode:str):
         """
         Get Data Object from IED
 
@@ -72,7 +72,13 @@ class IEDViewer:
         Returns:
             List of data object from selected Logical Node
         """
-        pass
+        if not self.client:
+            raise MMSError(f"Communication not initiliazed yet")
+
+        with self.client as client:
+
+            print(f"Loading data from /{LogicalDevice}/{LogicalNode}...")
+            return client.get_data_objects(LogicalDevice, LogicalNode)
 
 
     def getVendorName(self):
@@ -118,9 +124,10 @@ if __name__ == "__main__":
 
         # vendorName = IEDs.getVendorName()
         # Model = IEDs.getIEDModel()
-        LD = IEDs.getLogicalDevice()
-        LN = IEDs.getLogicalNode("IEDMEAS")
-        print(f"{LN}")
+        # LD = IEDs.getLogicalDevice()
+        # LN = IEDs.getLogicalNode("IEDMEAS")
+        DO = IEDs.getDataObject("IEDMEAS", "MMXU1")
+        print(f"{DO}")
     except MMSError as e:
         print(f"Error : {e}")
 
