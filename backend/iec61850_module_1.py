@@ -85,8 +85,11 @@ class IEDViewer:
         """
         Get IED Vendor Name
 
-        return:
+        Returns:
             Vendor name
+
+        Raises:
+            MSError
         """
         try:
             client = self.client
@@ -102,8 +105,11 @@ class IEDViewer:
         """
         Get IED Model name
 
-        return:
+        Returns:
             IED name
+        
+        Raises:
+            MSError
         """
         try:
             client = self.client
@@ -122,12 +128,26 @@ if __name__ == "__main__":
     try:
         IEDs.init("127.0.0.1", 102)
 
+        # # Vendorname
         # vendorName = IEDs.getVendorName()
+        # print(f"{vendorName}")
+
+        # # IED Model
         # Model = IEDs.getIEDModel()
+        # print(f"{Model}")
+
+        # # Get Logical Device
         # LD = IEDs.getLogicalDevice()
-        # LN = IEDs.getLogicalNode("IEDMEAS")
-        DO = IEDs.getDataObject("IEDMEAS", "MMXU1")
+        # print(f"{LD}")
+
+        # # Get Logical Node
+        # LN = IEDs.getLogicalNode("B1Q32FN4Measurements")
+        # print(f"{LN}")
+
+        # Get Data Object
+        DO = IEDs.getDataObject("B1Q32FN4Measurements", "PriFouMMXU1")
         print(f"{DO}")
+
     except MMSError as e:
         print(f"Error : {e}")
 
