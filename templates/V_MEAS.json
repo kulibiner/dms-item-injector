@@ -1,0 +1,22 @@
+[
+    {
+        "Name": "Tegangan CA",
+        "Unit": "KV",
+        "Object_Ref": "PPV.phsCA.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan A",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsA.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan B",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsB.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan C",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsC.cVal.mag.f"
+    }
+]

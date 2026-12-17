@@ -1,0 +1,62 @@
+[
+    {
+        "Name": "Frekuensi",
+        "Unit": "Hz",
+        "Object_Ref": "Hz.mag.f"
+    },
+    {
+        "Name": "Tot W",
+        "Unit": "MW",
+        "Object_Ref": "TotW.mag.f"
+    },
+    {
+        "Name": "Tot VAr",
+        "Unit": "MVAr",
+        "Object_Ref": "TotVAr.mag.f"
+    },
+    {
+        "Name": "Tot VA",
+        "Unit": "MVA",
+        "Object_Ref": "TotVA.mag.f"
+    },
+    {
+        "Name": "Tegangan AB",
+        "Unit": "KV",
+        "Object_Ref": "PPV.phsBC.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan CA",
+        "Unit": "KV",
+        "Object_Ref": "PPV.phsCA.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan A",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsA.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan B",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsB.cVal.mag.f"
+    },
+    {
+        "Name": "Tegangan C",
+        "Unit": "KV",
+        "Object_Ref": "PhV.phsC.cVal.mag.f"
+    },
+    {
+        "Name": "Arus A",
+        "Unit": "KV",
+        "Object_Ref": "A.phsA.cVal.mag.f"
+    },
+    {
+        "Name": "Arus B",
+        "Unit": "KV",
+        "Object_Ref": "A.phsB.cVal.mag.f"
+    },
+    {
+        "Name": "Arus C",
+        "Unit": "KV",
+        "Object_Ref": "A.phsC.cVal.mag.f"
+    }
+]
