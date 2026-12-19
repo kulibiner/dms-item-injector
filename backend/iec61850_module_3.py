@@ -50,7 +50,7 @@ class IEDViewer:
             iec61850.IedConnection_destroy(con)
 
 
-    def init(self, host:int , port:int):
+    def init(self, host:str , port:int):
         """
         Initialize communication with IED and extract all logical device/node
 
@@ -84,6 +84,10 @@ class IEDViewer:
 
                 with LinkedListGuard(ln_list) as guard:
                     self.logicalMatrix[ld] = [name for name in guard]
+
+
+    def get_logical_dn(self):
+        pass
 
 
     def _read_ref(self, con, full_ref: str):
@@ -201,9 +205,9 @@ if __name__ == "__main__":
 
     singleVal = "PPV.phsAB.cVal.mag.f"
 
-    while True:
-        time.sleep(0.5)
-        timeStart = time.perf_counter()
-        val = ied.read_any("B1Q32FN4Measurements", "PriFouMMXU1", singleVal)    
-        elapsed = time.perf_counter() - timeStart
-        print(f"Read Values: {val}, Waktu polling: {elapsed * 1000:.1f} ms")
+    # while True:
+    #     time.sleep(0.5)
+    #     timeStart = time.perf_counter()
+    #     val = ied.read_any("B1Q32FN4Measurements", "PriFouMMXU1", singleVal)    
+    #     elapsed = time.perf_counter() - timeStart
+    #     print(f"Read Values: {val}, Waktu polling: {elapsed * 1000:.1f} ms")

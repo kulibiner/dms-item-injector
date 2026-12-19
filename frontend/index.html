@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    
+    <title>Item Injector</title>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container">
+            <div class="drawer-body">
+                <div class="nav nav-pills navbar-nav">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link" href="connection.html">Connection</a>
+                <a class="nav-link" href="template.html">Templates</a>
+                </div>
+            </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <div class="container py-12">
+
+        <div class="row justify-content-center mb-8">
+            <div class="md:col-4">
+                <div class="card theme-accent">
+                    <div class="card-body">
+                        <h3 class="card-title">Host</h3>
+                        <p class="card-text">192.168.20.12 <span class="badge badge-outline theme-success">Online</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:col-4">
+                <div class="card theme-accent">
+                    <div class="card-body">
+                        <h3 class="card-title">Database Status</h3>
+                        <p class="card-text">Port: 3306 <span class="badge badge-outline theme-success">Connected</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:col-4">
+                <div class="card theme-accent">
+                    <div class="card-body">
+                        <h3 class="card-title">Local Time</h3>
+                        <p class="card-text">17:06:10 <span class="badge badge-outline theme-primary">DMS Time</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="md:col-12">
+
+                <div class="row">
+                    <div class="md:col-5">
+                        <div class="card card-subtle theme-primary">
+                            <div class="card-header">
+                                <h5 class="card-title">
+                                    IED 
+                                    <span class="badge badge-outline theme-success">
+                                        Connected
+                                    </span>
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="md:col-5">
+                                        <label for="iedhost" class="form-label mb-2">IP Address:</label>
+                                        <input type="text" name="iedhost" id="iedhost" class="form-control">
+                                    </div>
+                                    <div class="md:col-4">
+                                        <label for="iedhost" class="form-label mb-2">Port:</label>
+                                        <input type="number" name="iedhost" id="iedhost" class="form-control">
+                                    </div>
+                                    <div class="md:col-3 d-flex align-items-end justify-content-center">
+                                        <button class="btn-solid btn-outline w-100">Connect</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="md:col-7">
+                        <div class="card card-subtle theme-primary">
+                            <div class="card-header">
+                                <h5 class="card-title">Search Templates</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="md:col-3">
+                                        <label for="iedhost" class="form-label mb-2">Logical Device:</label>
+                                        <select class="form-control" id="ld">
+                                            <option value="">Choose LD</option>
+                                            <option value="">Measurement</option>
+                                            <option value="">Protection</option>
+                                        </select>
+                                    </div>
+                                    <div class="md:col-3">
+                                        <label for="iedhost" class="form-label mb-2">Logical Node:</label>
+                                        <select class="form-control" id="ln">
+                                            <option>Choose LN</option>
+                                            <option value="">PriFouMMXU1</option>
+                                            <option value="">PriFouMMXU1</option>
+                                        </select>
+                                    </div>
+                                    <div class="md:col-4">
+                                        <label for="iedhost" class="form-label mb-2">Template Item:</label>
+                                        <select class="form-control" id="ln">
+                                            <option>Choose LN</option>
+                                            <option value="">B_MEAS.json</option>
+                                            <option value="">IND_SIEMENS_SV72K.json</option>
+                                        </select>
+                                    </div>
+                                    <div class="md:col-2 d-flex align-items-end justify-content-center">
+                                        <button class="btn-solid btn-outline w-100">Scan</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="card card-subtle theme-primary my-10">
+                    <div class="card-header">
+                        <h5 class="card-title">Items</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive table-card">
+
+                            <table class="table table-hover table-striped align-middle theme-reset">
+                                <thead>
+                                    <tr>
+                                        <th>No</th>
+                                        <th>Name</th>
+                                        <th>Value</th>
+                                        <th>Scalling</th>
+                                        <th>Unit</th>
+                                        <th>DO</th>
+                                        <th>FC</th>
+                                        <th>Status</th>
+                                        <th>Enable</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Tegangan AB</td>
+                                        <td>20.20002</td>
+                                        <td style="width: 10%;"><input type="number" class="form-control" name="" id=""></td>
+                                        <td>KV</td>
+                                        <td>PPV.PhsAB.cVal.mag.f</td>
+                                        <td>[MX]</td>
+                                        <td><span class="badge badge-subtle theme-success">Found</span></td>
+                                        <td><input type="checkbox" class="check" id=""></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Tegangan AB</td>
+                                        <td>20.20002</td>
+                                        <td style="width: 10%;"><input type="number" class="form-control" name="" id=""></td>
+                                        <td>KV</td>
+                                        <td>PPV.PhsAB.cVal.mag.f</td>
+                                        <td>[MX]</td>
+                                        <td><span class="badge badge-subtle theme-success">Found</span></td>
+                                        <td><input type="checkbox" class="check" id=""></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Tegangan AB</td>
+                                        <td>20.20002</td>
+                                        <td style="width: 10%;"><input type="number" class="form-control" name="" id="" disabled></td>
+                                        <td>KV</td>
+                                        <td>PPV.PhsAB.cVal.mag.f</td>
+                                        <td>[MX]</td>
+                                        <td><span class="badge badge-subtle theme-danger">Not Found</span></td>
+                                        <td><input type="checkbox" class="check" id="" disabled></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

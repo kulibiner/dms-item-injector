@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    
+    <title>Item Injector</title>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container">
+            <div class="drawer-body">
+                <div class="nav nav-pills navbar-nav">
+                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                <a class="nav-link active" href="#">Connection</a>
+                <a class="nav-link" href="template.html">Templates</a>
+                </div>
+            </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <div class="container py-12">
+
+        <div class="row justify-content-center">
+            <div class="md:col-10">
+
+                <div class="card card-subtle theme-primary my-10">
+                    <div class="card-header">
+                        <h5 class="card-title">Connection</h5>
+                    </div>
+                    <div class="card-body">
+
+                        <div class="form-field my-2">
+                            <label for="dmshost" class="form-lable">IP Address DMS:</label>
+                            <input type="text" name="dmshost" id="dmshost" class="form-control">
+                        </div>
+                        <div class="row">
+                            <div class="form-field my-2 md:col-4">
+                                <label for="dmshost" class="form-lable">Database Username:</label>
+                                <input type="text" name="dmshost" id="dmshost" class="form-control">
+                            </div>
+                            <div class="form-field my-2 md:col-4">
+                                <label for="dmshost" class="form-lable">Database Password:</label>
+                                <input type="password" name="dmshost" id="dmshost" class="form-control">
+                            </div>
+                            <div class="form-field my-2 md:col-4">
+                                <label for="dmshost" class="form-lable">Database Port:</label>
+                                <input type="number" name="dmshost" id="dmshost" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="alert theme-success">
+                            <p>Database berhasil terkoneksi!</p>
+                        </div>
+                        <div class="alert theme-danger">
+                            <p>Database gagal terkoneksi!</p>
+                        </div>
+
+                        <div class="form-field my-2 align-self-end">
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn-outline theme-warning">Check Connection</button>
+                                <button type="button" class="btn-outline theme-primary">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

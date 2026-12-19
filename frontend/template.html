@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    
+    <title>Item Injector</title>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container">
+            <div class="drawer-body">
+                <div class="nav nav-pills navbar-nav">
+                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                <a class="nav-link" href="connection.html">Connection</a>
+                <a class="nav-link active" href="#">Templates</a>
+                </div>
+            </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <div class="container py-12">
+
+        <div class="row justify-content-center">
+            <div class="md:col-10">
+
+                <div class="card card-subtle theme-primary my-10">
+                    <div class="card-header">
+                        <h5 class="card-title">Template</h5>
+                    </div>
+                    <div class="card-body">
+
+                        <div class="form-field my-2">
+                            <label for="dmshost" class="form-lable">Template Name:</label>
+                            <select name="template" id="template" class="form-control">
+                                <option>Choose Template</option>
+                                <option value="1">B_MEAS.json</option>
+                                <option value="1">IND_GGIO_SV78K.json</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <div class="form-field my-2 md:col-3">
+                                <label for="dmshost" class="form-lable">Nama:</label>
+                                <input type="text" name="dmshost" id="dmshost" class="form-control">
+                            </div>
+                            <div class="form-field my-2 md:col-3">
+                                <label for="dmshost" class="form-lable">Full Data Object:</label>
+                                <input type="text" name="dmshost" id="dmshost" class="form-control">
+                            </div>
+                            <div class="form-field my-2 md:col-3">
+                                <label for="dmshost" class="form-lable">Unit:</label>
+                                <select name="template" id="template" class="form-control">
+                                    <option>Choose Unit</option>
+                                    <option value="1">KV</option>
+                                    <option value="1">MW</option>
+                                    <option value="1">MVAr</option>
+                                    <option value="1">MVA</option>
+                                    <option value="1">Hz</option>
+                                    <option value="1">A</option>
+                                    <option value="1">degree</option>
+                                    <option value="1">BOOLEAN</option>
+                                </select>
+                            </div>
+                            <div class="form-field my-2 md:col-3">
+                                <label for="dmshost" class="form-lable">Group:</label>
+                                <select name="template" id="template" class="form-control">
+                                    <option>Choose Unit</option>
+                                    <option value="1">Arus</option>
+                                    <option value="1">Tegangan</option>
+                                    <option value="1">Power</option>
+                                    <option value="1">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-field my-2 align-self-end">
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn-outline theme-secondary">Create New Template</a>
+                                <button type="button" class="btn-outline theme-primary">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-subtle theme-accent my-10">
+                    <div class="card-header">
+                        <h5 class="card-title">B_MEAS.json</h5>
+                    </div>
+                    <div class="card-body">
+
+                        <div class="table-responsive table-card">
+
+                            <table class="table table-hover table-striped align-middle theme-reset">
+                                <thead>
+                                    <tr>
+                                        <th>No</th>
+                                        <th>Nama</th>
+                                        <th>Full Data Object</th>
+                                        <th>Unit</th>
+                                        <th>Group</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Tegangan AB</td>
+                                        <td>PPV.PhsAB.cVal.mag.f</td>
+                                        <td>KV</td>
+                                        <td>Tegangan</td>
+                                        <td>
+                                            <div class="btn-group btn-group-xs" role="group" aria-label="Basic example">
+                                                <button type="button" class="btn-solid btn-outline theme-danger">Delete</button>
+                                                <button type="button" class="btn-solid btn-outline theme-warning">Edit</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Tegangan AB</td>
+                                        <td>PPV.PhsAB.cVal.mag.f</td>
+                                        <td>KV</td>
+                                        <td>Tegangan</td>
+                                        <td>
+                                            <div class="btn-group btn-group-xs" role="group" aria-label="Basic example">
+                                                <button type="button" class="btn-solid btn-outline theme-danger">Delete</button>
+                                                <button type="button" class="btn-solid btn-outline theme-warning">Edit</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                   
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
